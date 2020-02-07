@@ -1,5 +1,5 @@
 # Welcome to the RestAPI wiki!
-Please remember that this RestAPI still is under development, therefore some documentation and functions are missing.
+Please remember that this RestAPI still is under development, therefore some documentation and functions are missing or deprecated.
 
 **TOC**
 - [Service](#service)
