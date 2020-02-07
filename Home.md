@@ -1,9 +1,11 @@
 # Welcome to the RestAPI wiki!
+Please remember that this RestAPI still is under development, therefore some documentation is missing.
+
 **TOC**
-- Services
-- Wiki
-- Blogg
-- Calendar
+- [Service](#service)
+- [Wiki](#wiki)
+- [Blogg](#blogg)
+- [Calendar](#calendar)
 
 ## Services
 ### GET
