@@ -4,7 +4,7 @@ Please remember that this RestAPI still is under development, therefore some doc
 **TOC**
 - [Service](#service)
 - [Wiki](#wiki)
-- [Blogg](#blogg)
+- [Blog](#blog)
 - [Calendar](#calendar)
 
 ## Services
@@ -128,7 +128,7 @@ Not implemented yet.
 ### DELETE
 **Not implemented yet.**
 
-## Blogg
+## Blog
 ### GET
 **Not implemented yet.**
 
