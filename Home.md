@@ -10,7 +10,7 @@ Please remember that this RestAPI still is under development, therefore some doc
 ## Services
 ### GET
 #### `GET` ```/api/services/```
-Retrieve all list of all services.
+Retrieve list of all services.
 
 | Parameter  |                 Description                     |
 |------------|-------------------------------------------------|
