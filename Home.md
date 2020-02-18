@@ -1,3 +1,4 @@
+
 # Welcome to the RestAPI wiki!
 Please remember that this RestAPI still is under development, therefore some documentation and functions are missing or deprecated.
 
@@ -120,7 +121,19 @@ Not implemented yet.
 **Not implemented yet.**
 
 ### POST
-**Not implemented yet.**
+#### `POST` ```/api/wiki/article/```
+Create an article by providing the parameters bellow.
+
+| Parameter  |                      Description                     |
+|------------|------------------------------------------------------|
+| wikiId  | The given id of the wiki.                         |
+| createdUserId| The given id of the user who creates the article|
+| acceptedUserId| The given id of the user who accepts the article|
+| title| The title of the article|
+| date | The date when the article is created|
+| hidden| Hides the article from the public (default: **false**)|
+| locked| Locks the article from editing (default: **false**)|
+| source| The source of the articles contents|
 
 ### PATCH
 **Not implemented yet.**
