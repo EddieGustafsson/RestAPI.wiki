@@ -243,6 +243,7 @@ Retrieves information about the given article Id.
             "title": "Test",
             "date": "2020-02-18T00:00:00.000Z",
             "hidden": false,
+            "locked": false,
             "source": "Hej, jag gillar glass.",
             "request": {
                 "message": "Retrive all articles from one wiki",
