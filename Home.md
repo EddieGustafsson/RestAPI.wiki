@@ -10,7 +10,7 @@ Please remember that this RestAPI still is under development, therefore some doc
 
 ## Services
 ### GET
-#### `GET` ```/api/services/```
+#### `GET` ```/v1/services/```
 Retrieve a list of all services.
 
 | Parameter  |                 Description                     |
@@ -47,7 +47,7 @@ Retrieve a list of all services.
 ````
 
 
-#### `GET` ```/api/services/{serviceId}/```
+#### `GET` ```/v1/services/{serviceId}/```
 View details of a given serviceId.
 
 | Parameter  |                      Description                     |
@@ -74,7 +74,7 @@ View details of a given serviceId.
 
 
 ### POST
-#### `POST` ```/api/services/```
+#### `POST` ```/v1/services/```
 Create a service by providing the parameters bellow.
 
 | Parameter  |                      Description                     |
@@ -89,7 +89,7 @@ Not implemented yet.
 ````
 
 ### PATCH
-#### `PATCH` ```/api/services/{serviceId}/```
+#### `PATCH` ```/v1/services/{serviceId}/```
 Update service details by providing the parameters bellow.
 
 | Parameter  |                      Description                     |
@@ -104,7 +104,7 @@ Not implemented yet.
 ````
 
 ### DELETE
-#### `DELETE` ```/api/services/{serviceId}/```
+#### `DELETE` ```/v1/services/{serviceId}/```
 Delete a service by providing the parameters bellow.
 
 | Parameter  |                      Description                     |
@@ -118,7 +118,7 @@ Not implemented yet.
 
 ## Wiki
 ### GET
-#### `GET` ```/api/wiki/```
+#### `GET` ```/v1/wiki/```
 
 Retrieves all current wikis. 
 
@@ -150,7 +150,7 @@ Retrieves all current wikis.
 
 
 
-#### `GET` ```/api/wiki/{wikiId}```
+#### `GET` ```/v1/wiki/{wikiId}```
 
 Retrieves information about one wiki.
 
@@ -177,7 +177,7 @@ Retrieves information about one wiki.
 
 
 
-#### `GET` ```/api/wiki/articles/{wikiId}```
+#### `GET` ```/v1/wiki/articles/{wikiId}```
 
 Retrieves all articles of one wiki.
 
@@ -223,7 +223,7 @@ Retrieves all articles of one wiki.
 
 
 
-#### `GET` ```/api/wiki/article/{articleId}```
+#### `GET` ```/v1/wiki/article/{articleId}```
 
 Retrieves information about the given article Id.
 
@@ -243,6 +243,7 @@ Retrieves information about the given article Id.
             "title": "Test",
             "date": "2020-02-18T00:00:00.000Z",
             "hidden": false,
+            "locked": false,
             "source": "Hej, jag gillar glass.",
             "request": {
                 "message": "Retrive all articles from one wiki",
@@ -257,7 +258,7 @@ Retrieves information about the given article Id.
 
 
 ### POST
-#### `POST` ```/api/wiki/article/```
+#### `POST` ```/v1/wiki/article/```
 Create an article by providing the parameters bellow.
 
 | Parameter  |                      Description                     |
@@ -272,7 +273,7 @@ Create an article by providing the parameters bellow.
 | source| The source of the articles contents|
 
 ### PATCH
-#### `PATCH` ```/api/wiki/article/{articleId}```
+#### `PATCH` ```/v1/wiki/article/{articleId}```
 
 Update the article by providing the parameters bellow in a JSON body.
 
@@ -290,7 +291,7 @@ Update the article by providing the parameters bellow in a JSON body.
 
 
 ### DELETE
-#### `DELETE` ```/api/wiki/article/```
+#### `DELETE` ```/v1/wiki/article/```
 
 Delete an article by providing the parameters bellow.
 
