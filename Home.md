@@ -118,7 +118,143 @@ Not implemented yet.
 
 ## Wiki
 ### GET
-**Not implemented yet.**
+#### `GET` ```/api/wiki/```
+
+Retrieves all current wikis. 
+
+**Response Format:**
+
+````JSON
+{
+    "count": 2,
+    "wiki": [
+        {
+            "_id": "5e2ccd806a5b16f340992d7b",
+            "private": false,
+            "request": {
+                "type": "GET",
+                "url": "http://localhost:8080/wiki/5e2ccd806a5b16f340992d7b"
+            }
+        },
+        {
+            "_id": "5e3d8eb1a235eb3c059132d2",
+            "private": false,
+            "request": {
+                "type": "GET",
+                "url": "http://localhost:8080/wiki/5e3d8eb1a235eb3c059132d2"
+            }
+        }
+    ]
+}
+````
+
+
+
+#### `GET` ```/api/wiki/{wikiId}```
+
+Retrieves information about one wiki.
+
+| Parameter | Description               |
+| --------- | ------------------------- |
+| wikiId    | The given Id of the wiki. |
+
+**Response format:**
+
+```json
+{
+    "wiki": {
+        "private": false,
+        "_id": "5e2ccd806a5b16f340992d7b",
+        "service": "5e2c6d3b9c2eec715c064d8b",
+        "__v": 0
+    },
+    "request": {
+        "type": "GET",
+        "url": "http://localhost:8080/wiki"
+    }
+}
+```
+
+
+
+#### `GET` ```/api/wiki/articles/{wikiId}```
+
+Retrieves all articles of one wiki.
+
+| Parameter | Description              |
+| --------- | ------------------------ |
+| wikiId    | The given Id of the Wiki |
+
+**Response format:**
+
+```json
+{
+    "count": 2,
+    "articles": [
+        {
+            "_id": "5e4bf129a2138b1d859afc85",
+            "created_user_id": "5e4bd5f0f6a2f81a32fbcf8d",
+            "accepted_user_id": "5e4bd5f0f6a2f81a32fbcf8d",
+            "title": "Test",
+            "date": "2020-02-18T00:00:00.000Z",
+            "hidden": false,
+            "source": "Hej, jag gillar glass.",
+            "request": {
+                "type": "GET",
+                "url": "http://localhost:8080/article/5e4bf129a2138b1d859afc85"
+            }
+        },
+        {
+            "_id": "5e4cf385ae90bf2c0e942288",
+            "created_user_id": "5e4bd5f0f6a2f81a32fbcf8d",
+            "accepted_user_id": "5e4bd5f0f6a2f81a32fbcf8d",
+            "title": "Marvel",
+            "date": "2020-02-19T00:00:00.000Z",
+            "hidden": false,
+            "source": "**Marvel**",
+            "request": {
+                "type": "GET",
+                "url": "http://localhost:8080/article/5e4cf385ae90bf2c0e942288"
+            }
+        }
+    ]
+}
+```
+
+
+
+#### `GET` ```/api/wiki/article/{articleId}```
+
+Retrieves information about the given article Id.
+
+| Parameter | Description                 |
+| --------- | --------------------------- |
+| articleId | The given Id of the article |
+
+**Response format:**
+
+```json
+{
+    "article": [
+        {
+            "_id": "5e4bf129a2138b1d859afc85",
+            "created_user_id": "5e4bd5f0f6a2f81a32fbcf8d",
+            "accepted_user_id": "5e4bd5f0f6a2f81a32fbcf8d",
+            "title": "Test",
+            "date": "2020-02-18T00:00:00.000Z",
+            "hidden": false,
+            "source": "Hej, jag gillar glass.",
+            "request": {
+                "message": "Retrive all articles from one wiki",
+                "type": "GET",
+                "url": "http://localhost:8080/articles/5e2ccd806a5b16f340992d7b"
+            }
+        }
+    ]
+}
+```
+
+
 
 ### POST
 #### `POST` ```/api/wiki/article/```
@@ -136,12 +272,34 @@ Create an article by providing the parameters bellow.
 | source| The source of the articles contents|
 
 ### PATCH
-**Not implemented yet.**
+#### `PATCH` ```/api/wiki/article/{articleId}```
+
+Update the article by providing the parameters bellow in a JSON body.
+
+| Parameter      | Description                                      |
+| -------------- | ------------------------------------------------ |
+| wikiId         | The given id of the wiki.                        |
+| createdUserId  | The given id of the user who creates the article |
+| acceptedUserId | The given id of the user who accepts the article |
+| title          | The title of the article                         |
+| date           | The date when the article is created             |
+| hidden         | Hides the article from the public                |
+| locked         | Locks the article from editing                   |
+| source         | The source of the articles contents              |
+
+
 
 ### DELETE
-**Not implemented yet.**
+#### `DELETE` ```/api/wiki/article/```
 
-## Blog
+Delete an article by providing the parameters bellow.
+
+| Parameter | Description                 |
+| --------- | --------------------------- |
+| articleId | The given Id of the article |
+
+
+
 ### GET
 **Not implemented yet.**
 
