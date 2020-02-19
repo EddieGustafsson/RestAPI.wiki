@@ -121,7 +121,7 @@ Not implemented yet.
 **Not implemented yet.**
 
 ### POST
-#### `POST` ```/api/wikis/article/```
+#### `POST` ```/api/wiki/article/```
 Create an article by providing the parameters bellow.
 
 | Parameter  |                      Description                     |
