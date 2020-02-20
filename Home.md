@@ -292,7 +292,7 @@ Update the article by providing the parameters bellow in a JSON body.
 | source         | The source of the articles contents                    |
 
 ### DELETE
-#### `DELETE` ```/v1/wiki/article/```
+#### `DELETE` ```/v1/wiki/article/{articleId}```
 
 Delete an article by providing the parameters bellow.
 
