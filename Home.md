@@ -199,7 +199,6 @@ Retrieves all articles of one wiki.
             "title": "Test",
             "date": "2020-02-18T00:00:00.000Z",
             "hidden": false,
-            "source": "Hej, jag gillar glass.",
             "request": {
                 "type": "GET",
                 "url": "http://localhost:8080/article/5e4bf129a2138b1d859afc85"
@@ -212,7 +211,6 @@ Retrieves all articles of one wiki.
             "title": "Marvel",
             "date": "2020-02-19T00:00:00.000Z",
             "hidden": false,
-            "source": "**Marvel**",
             "request": {
                 "type": "GET",
                 "url": "http://localhost:8080/article/5e4cf385ae90bf2c0e942288"
