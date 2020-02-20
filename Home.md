@@ -3,6 +3,7 @@
 Please remember that this RestAPI still is under development, therefore some documentation and functions are missing or deprecated.
 
 **TOC**
+
 - [Service](#service)
 - [Wiki](#wiki)
 - [Blog](#blog)
@@ -270,6 +271,7 @@ Create an article by providing the parameters bellow.
 | date | The date when the article is created|
 | hidden| Hides the article from the public (default: **false**)|
 | locked| Locks the article from editing (default: **false**)|
+| tags | Specific tags for the article (required: **false**) |
 | source| The source of the articles contents|
 
 ### PATCH
@@ -277,18 +279,17 @@ Create an article by providing the parameters bellow.
 
 Update the article by providing the parameters bellow in a JSON body.
 
-| Parameter      | Description                                      |
-| -------------- | ------------------------------------------------ |
-| wikiId         | The given id of the wiki.                        |
-| createdUserId  | The given id of the user who creates the article |
-| acceptedUserId | The given id of the user who accepts the article |
-| title          | The title of the article                         |
-| date           | The date when the article is created             |
-| hidden         | Hides the article from the public                |
-| locked         | Locks the article from editing                   |
-| source         | The source of the articles contents              |
-
-
+| Parameter      | Description                                            |
+| -------------- | ------------------------------------------------------ |
+| wikiId         | The given id of the wiki.                              |
+| createdUserId  | The given id of the user who creates the article       |
+| acceptedUserId | The given id of the user who accepts the article       |
+| title          | The title of the article                               |
+| date           | The date when the article is created                   |
+| hidden         | Hides the article from the public (default: **false**) |
+| locked         | Locks the article from editing (default: **false**)    |
+| tags           | Specific tags for the article (required: **false**)    |
+| source         | The source of the articles contents                    |
 
 ### DELETE
 #### `DELETE` ```/v1/wiki/article/```
